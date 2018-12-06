@@ -1,1 +1,1 @@
-[H2 Overview](https://github.com/dnsonin/h2overview/blob/master/H2_Overview.pdf)
+[H2 Overview](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/blob/master/doc/H2_Overview.pdf)
