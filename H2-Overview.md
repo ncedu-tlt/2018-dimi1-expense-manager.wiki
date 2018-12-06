@@ -28,6 +28,8 @@ http://www.h2database.com/html/download.html
 ***
 
 ![Slide8](https://github.com/dnsonin/h2overview/blob/master/Slide8.PNG)
+* https://github.com/ncedu-tlt/2018-dimi1-expense-manager/blob/master/doc/H2_Overview.pdf
+
 * http://www.h2database.com/html/main.html
 * https://ru.wikipedia.org/wiki/H2
 * https://ru.bmstu.wiki/H2_Database_Engine
