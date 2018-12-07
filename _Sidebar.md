@@ -1,1 +1,2 @@
 [H2 Overview](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/blob/master/doc/H2_Overview.pdf)
+[Git & Intellij Idea Overview](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/blob/master/doc/Git_and_IntellijIdea_Overview.pdf)
