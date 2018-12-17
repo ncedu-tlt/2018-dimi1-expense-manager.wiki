@@ -5,7 +5,7 @@
 - обсудить и разработать презентацию Collaboration (мерж, комит, бранч, lifecycle ишей, код испекция, групповой чат) - ???
 - обсудить создание интерфейсов для lab1 (Entity(с методами (Add, Get, Delete, Modify))-> Account and etc.) - ???
 
-19.12 - JDBC console application
+17.12 - JDBC console application
 ***
 - **Показать презентацию c JDBC и JSP for Spring Boot** - Денис
 - Подготовить проект болванку lab1 для работы с JDBC - Гриша
