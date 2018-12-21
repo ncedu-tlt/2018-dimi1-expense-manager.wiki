@@ -92,6 +92,10 @@ N - и т.п...
 ***
 
 
-### Задача: Web приложение "Свежие Новости".
+### Задача: Web приложение "Свежие Новости"
+<details>
+  <summary>Условия...</summary>
+  .11222
+</details>
+Практика: **Java IO, [HttpServer](https://docs.oracle.com/javase/8/docs/jre/api/net/httpserver/spec/com/sun/net/httpserver/HttpServer.html), [URL](https://docs.oracle.com/javase/8/docs/api/java/net/URL.html); [HTML \<form\>](http://htmlbook.ru/html/form)**
 
-Практика: **Java IO, [HttpServer](https://docs.oracle.com/javase/8/docs/jre/api/net/httpserver/spec/com/sun/net/httpserver/HttpServer.html), [URL](https://docs.oracle.com/javase/8/docs/api/java/net/URL.html); [HTML \<form\>](http://htmlbook.ru/html/form)**.
