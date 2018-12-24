@@ -118,7 +118,7 @@ N - и т.п...
   <summary>Условия задачи...</summary>
 
 1. Разработать Web-приложение состоящее из одной страницы.
-1. Страница содержит 3 элемента: текстовый блок, селектор из чисел от 1 до 50 и кнопка.
+1. Страница содержит 3 элемента: текстовый блок, селектор из чисел от 1 до 50 и кнопку.
 1. В текстовом блоке отображается новостной заголовок и текст.
 1. Селектор представляет собой html элемент \<select\> который содержит 50 \<option\>.
 1. По нажатию кнопки страница перезагружается с GET/POST параметром number=[число выбранное в селекторе].
@@ -130,7 +130,7 @@ N - и т.п...
 
 * Для изменения числа в селекторе на случайное, можно использовать JavaScript или Java Random
 * Для поднятия сервера на localhost можно использовать класс [Java simple URL reader](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/wiki/Simple-Java-Web-Server-at-localhost)
-* Для получение контента с сайта http://olegmakarenko.ru/news/ можно использовать класс [Simple Java URL reader](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/wiki/Simple-Java-URL-reader)
+* Для получения контента с сайта http://olegmakarenko.ru/news/ можно использовать класс [Simple Java URL reader](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/wiki/Simple-Java-URL-reader)
 
 </details>
 
