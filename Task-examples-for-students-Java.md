@@ -129,7 +129,7 @@ N - и т.п...
 1. Текст новости берётся из \<div\> элемента, следующего за \<h2 class="news_headline"\>.
 
 * Для изменения числа в селекторе на случайное, можно использовать JavaScript или Java Random
-* Для поднятия сервера на localhost можно использовать класс [Java simple URL reader](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/wiki/Simple-Java-Web-Server-at-localhost)
+* Для поднятия сервера на localhost можно использовать класс [Simple Java Web Server at localhost](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/wiki/Simple-Java-Web-Server-at-localhost)
 * Для получения контента с сайта http://olegmakarenko.ru/news/ можно использовать класс [Simple Java URL reader](https://github.com/ncedu-tlt/2018-dimi1-expense-manager/wiki/Simple-Java-URL-reader)
 
 </details>
